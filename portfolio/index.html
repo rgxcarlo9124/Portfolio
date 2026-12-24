@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<!--
+  PORTFOLIO — Rahul Ganesh R
+  Role: Data Enthusiast
+  Email: r.ganesh.rahul@gmail.com
+  GitHub: https://github.com/rgxcarlo9124
+  Projects & skills reflect the verified public GitHub repositories and
+  the apps contained in this Portfolio repository. Forked repos are
+  explicitly labelled with their upstream parents.
+-->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahul Ganesh R — Data Enthusiast. Exploring data, forecasting, and web development through hands-on projects and public GitHub repositories.">
+  <meta name="theme-color" content="#FAF7F2">
+  <title>Rahul Ganesh R — Data Enthusiast</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Background ambient geometry -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Go to top">
+        <span class="brand-mark" aria-hidden="true">RGR</span>
+        <span class="brand-text">Rahul Ganesh R</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Focus Areas</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Switch color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Focus Areas</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="mailto:r.ganesh.rahul@gmail.com" class="btn btn-secondary btn-sm">r.ganesh.rahul@gmail.com</a>
+        <a href="https://github.com/rgxcarlo9124" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="mono">Data Enthusiast &middot; github.com/rgxcarlo9124</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="serif-accent">Rahul Ganesh R</span>.<br>
+            <span class="hero-role">Data Enthusiast</span>
+          </h1>
+
+          <p class="hero-lead">
+            Drawn to the patterns behind data and the craft of turning ideas into working software&mdash;exploring
+            forecasting notebooks in Python, building clean web interfaces, and learning from open-source tools along the way.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-meta">
+            <a href="mailto:r.ganesh.rahul@gmail.com" class="meta-link">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>r.ganesh.rahul@gmail.com</span>
+            </a>
+            <a href="https://github.com/rgxcarlo9124" target="_blank" rel="noopener noreferrer" class="meta-link">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+              </svg>
+              <span>github.com/rgxcarlo9124</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Identity Card -->
+        <aside class="hero-card reveal" aria-label="Profile card">
+          <div class="hero-card-top">
+            <span class="mono card-label">PROFILE // INDEX</span>
+            <span class="mono card-badge">3 PUBLIC REPOS</span>
+          </div>
+
+          <div class="monogram-frame">
+            <div class="monogram-ring" aria-hidden="true"></div>
+            <div class="monogram-letters monogram-letters--triple" aria-hidden="true">RGR</div>
+            <p class="monogram-caption mono">Data &middot; Web &middot; Open Source</p>
+          </div>
+
+          <dl class="profile-list">
+            <div class="profile-row">
+              <dt>Name</dt>
+              <dd>Rahul Ganesh R</dd>
+            </div>
+            <div class="profile-row">
+              <dt>Role</dt>
+              <dd>Data Enthusiast</dd>
+            </div>
+            <div class="profile-row">
+              <dt>Email</dt>
+              <dd>r.ganesh.rahul@gmail.com</dd>
+            </div>
+            <div class="profile-row">
+              <dt>GitHub</dt>
+              <dd>@rgxcarlo9124</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow mono">01 &mdash; About</span>
+          <h2 class="section-title">Curious about <span class="serif-accent">data</span>, driven to build.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose card reveal">
+            <p>
+              I&rsquo;m a data enthusiast who enjoys digging into how information turns into clear insight
+              and practical tools. Whether it&rsquo;s experimenting with time-series forecasting notebooks in
+              <strong>Python</strong>, <strong>Jupyter Notebook</strong>, and <strong>CatBoost</strong>, or
+              structuring data cleanly in <strong>SQLite</strong>, I like learning by working directly with code.
+            </p>
+            <p>
+              My public repositories tell that story in progress: starting from forecasting experiments in the
+              forked <strong>Model-Train</strong> repository, putting together web and backend fundamentals in
+              this <strong>Portfolio</strong> (with <strong>HTML</strong>, <strong>CSS</strong>,
+              <strong>JavaScript</strong>, and <strong>Flask</strong>), and exploring modern
+              <strong>TypeScript</strong> and AI-native tooling through <strong>nitrostack</strong>.
+            </p>
+          </div>
+
+          <div class="about-notes card reveal">
+            <h3 class="notes-heading">The Journey So Far <span class="placeholder-tag">GitHub Snapshot</span></h3>
+            <ul class="snapshot-list">
+              <li>
+                <span class="snapshot-label mono">Chapter 01 &middot; Modeling</span>
+                <span class="snapshot-value">Time-series forecasting exploration with Python, Jupyter Notebook &amp; CatBoost (<code>Model-Train</code> fork).</span>
+              </li>
+              <li>
+                <span class="snapshot-label mono">Chapter 02 &middot; Web &amp; Backend</span>
+                <span class="snapshot-value">Responsive static pages &amp; a validated Flask + SQLite guestbook app (<code>Portfolio</code>).</span>
+              </li>
+              <li>
+                <span class="snapshot-label mono">Chapter 03 &middot; Exploring Next</span>
+                <span class="snapshot-value">Following full-stack TypeScript &amp; MCP/AI-native tooling (<code>nitrostack</code> fork).</span>
+              </li>
+              <li>
+                <span class="snapshot-label mono">Reach Out</span>
+                <span class="snapshot-value">Always open to data discussions, feedback, and collaboration via email or GitHub.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus Areas / Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow mono">02 &mdash; Skills &amp; Focus Areas</span>
+          <h2 class="section-title">How the <span class="serif-accent">toolkit</span> fits together.</h2>
+          <p class="section-subtitle">
+            Technologies represented across my public GitHub repositories and the web apps inside this portfolio.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <div class="skill-index mono">A</div>
+            <h3>Data &amp; Forecasting</h3>
+            <p class="skill-desc">Notebook-driven exploration and time-series modeling workflows seen in the forked <code>Model-Train</code> repository.</p>
+            <ul class="chip-list" aria-label="Data and forecasting skills">
+              <li class="chip">Python</li>
+              <li class="chip">Jupyter Notebook</li>
+              <li class="chip">CatBoost</li>
+              <li class="chip">Time-Series</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-index mono">B</div>
+            <h3>Web &amp; Backend Foundations</h3>
+            <p class="skill-desc">Turning ideas into live, responsive interfaces backed by clean APIs and SQLite storage in this <code>Portfolio</code> repo.</p>
+            <ul class="chip-list" aria-label="Web and backend skills">
+              <li class="chip">HTML &amp; CSS</li>
+              <li class="chip">JavaScript</li>
+              <li class="chip">Flask</li>
+              <li class="chip">SQLite</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-index mono">C</div>
+            <h3>Tooling &amp; Ecosystems</h3>
+            <p class="skill-desc">Version control, deployment readiness, and studying modern AI-native frameworks like the forked <code>nitrostack</code> repo.</p>
+            <ul class="chip-list" aria-label="Tooling and ecosystems">
+              <li class="chip">TypeScript</li>
+              <li class="chip">Shell</li>
+              <li class="chip">Git &amp; GitHub</li>
+              <li class="chip">gunicorn</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="eyebrow mono">03 &mdash; GitHub Repositories</span>
+            <h2 class="section-title">Public <span class="serif-accent">projects</span>.</h2>
+            <p class="section-subtitle">
+              Pulled directly from <a href="https://github.com/rgxcarlo9124" target="_blank" rel="noopener noreferrer" class="inline-accent-link">github.com/rgxcarlo9124</a>.
+              Forked repositories are clearly labelled with their upstream parent.
+            </p>
+          </div>
+
+          <div class="projects-toolbar">
+            <div class="filter-group" role="group" aria-label="Filter repositories">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (3)</button>
+              <button type="button" class="filter-btn" data-filter="original" aria-pressed="false">Original (1)</button>
+              <button type="button" class="filter-btn" data-filter="fork" aria-pressed="false">Forked (2)</button>
+            </div>
+
+            <div class="view-switcher" role="group" aria-label="Project layout view">
+              <button type="button" class="switch-btn is-active" data-view="grid" aria-pressed="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+                <span>Grid</span>
+              </button>
+              <button type="button" class="switch-btn" data-view="list" aria-pressed="false">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"></path>
+                </svg>
+                <span>List</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-container is-grid" id="projectsContainer">
+          <article class="project-card card reveal" data-kind="original">
+            <div class="project-visual project-visual--one" aria-hidden="true">
+              <span class="mono visual-slot">PORTFOLIO</span>
+              <span class="visual-hint">Original repository</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="origin-tag origin-tag--original">Original Repo</span>
+                <span class="mono project-year">2026</span>
+              </div>
+              <h3 class="project-title">Portfolio</h3>
+              <p class="project-desc">
+                Personal portfolio repository (&ldquo;My portfolio&rdquo;) containing this static site,
+                the standalone ByteCraft Society demo page, and the Flask + SQLite guestbook app.
+              </p>
+              <ul class="chip-list chip-list-sm" aria-label="Portfolio stack">
+                <li class="chip">HTML</li>
+                <li class="chip">CSS</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">Python / Flask</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/rgxcarlo9124/Portfolio" target="_blank" rel="noopener noreferrer" class="text-link">
+                  <span>View on GitHub</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="#top" class="text-link text-link-muted">
+                  <span>You&rsquo;re here</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-kind="fork">
+            <div class="project-visual project-visual--two" aria-hidden="true">
+              <span class="mono visual-slot">MODEL-TRAIN</span>
+              <span class="visual-hint">Fork &middot; Time-series ML</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="origin-tag">Fork &middot; JesanNJ/Model-Train</span>
+                <span class="mono project-year">2025</span>
+              </div>
+              <h3 class="project-title">Model-Train</h3>
+              <p class="project-desc">
+                Forked repository containing a Jupyter Notebook (<code>time_series_forecasting_with_cat_boost.ipynb</code>)
+                and Python script (<code>Stock Forcast Main.py</code>) for time-series forecasting with CatBoost.
+              </p>
+              <ul class="chip-list chip-list-sm" aria-label="Model-Train languages">
+                <li class="chip">Jupyter Notebook</li>
+                <li class="chip">Python</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/rgxcarlo9124/Model-Train" target="_blank" rel="noopener noreferrer" class="text-link">
+                  <span>View Fork</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="https://github.com/JesanNJ/Model-Train" target="_blank" rel="noopener noreferrer" class="text-link text-link-muted">
+                  <span>Upstream</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-kind="fork">
+            <div class="project-visual project-visual--three" aria-hidden="true">
+              <span class="mono visual-slot">NITROSTACK</span>
+              <span class="visual-hint">Fork &middot; TypeScript framework</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="origin-tag">Fork &middot; nitrocloudofficial</span>
+                <span class="mono project-year">2026</span>
+              </div>
+              <h3 class="project-title">nitrostack</h3>
+              <p class="project-desc">
+                Fork of nitrocloudofficial/nitrostack: &ldquo;The full-stack TypeScript framework to build,
+                test, and deploy production-ready MCP servers and AI-native apps.&rdquo;
+              </p>
+              <ul class="chip-list chip-list-sm" aria-label="nitrostack languages">
+                <li class="chip">TypeScript</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">CSS</li>
+                <li class="chip">Shell</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/rgxcarlo9124/nitrostack" target="_blank" rel="noopener noreferrer" class="text-link">
+                  <span>View Fork</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="https://nitrostack.ai" target="_blank" rel="noopener noreferrer" class="text-link text-link-muted">
+                  <span>Project Site &nearr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-panel card reveal">
+          <div class="contact-content">
+            <span class="eyebrow mono">04 &mdash; Contact</span>
+            <h2 class="section-title">Let&rsquo;s <span class="serif-accent">connect</span>.</h2>
+            <p class="contact-desc">
+              Interested in talking about data, learning resources, or collaborating on a project?
+              Feel free to drop a note by email or explore the repositories on GitHub.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="mono contact-label">Email</span>
+              <a href="mailto:r.ganesh.rahul@gmail.com" class="contact-value" id="emailValue">r.ganesh.rahul@gmail.com</a>
+              <div class="contact-item-actions">
+                <a href="mailto:r.ganesh.rahul@gmail.com" class="btn btn-primary btn-sm">Send Email</a>
+                <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn" data-copy="r.ganesh.rahul@gmail.com">
+                  Copy Email
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="mono contact-label">GitHub</span>
+              <a href="https://github.com/rgxcarlo9124" target="_blank" rel="noopener noreferrer" class="contact-value">
+                github.com/rgxcarlo9124
+              </a>
+              <div class="contact-item-actions">
+                <a href="https://github.com/rgxcarlo9124" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <span>Open Profile</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> <strong>Rahul Ganesh R</strong> &middot;
+        <span class="footer-note">Repositories synced from GitHub (<code>@rgxcarlo9124</code>).</span>
+      </p>
+      <div class="footer-links">
+        <a href="mailto:r.ganesh.rahul@gmail.com">Email</a>
+        <a href="https://github.com/rgxcarlo9124" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

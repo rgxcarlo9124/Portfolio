@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign the guestbook and read notes left by visitors. Built with Flask, SQLite, HTML, CSS, and JavaScript.">
+  <meta name="theme-color" content="#F8F6F1">
+  <title>The Guestbook &mdash; Sign &amp; Read Notes</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="{{ url_for('index') }}" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <path d="M8 7h8M8 11h6"></path>
+          </svg>
+        </span>
+        <span>The Guestbook</span>
+      </a>
+
+      <div class="topbar-actions">
+        <span class="stack-pill mono">Flask &middot; SQLite</span>
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-layout">
+    <!-- Left Column: Intro + Composer -->
+    <aside class="composer-column">
+      <div class="intro">
+        <div class="eyebrow mono">Public Signature Wall</div>
+        <h1 class="page-title">Leave a <span class="serif-accent">note</span> for the next visitor.</h1>
+        <p class="page-subtitle">
+          Say hello, share a quick thought, or sign your name. Every entry is stored in SQLite and displayed instantly below.
+        </p>
+
+        <div class="stats-row" aria-label="Guestbook summary">
+          <div class="stat-box">
+            <span class="stat-value mono" id="totalCount">{{ total }}</span>
+            <span class="stat-label">Messages</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value mono">{{ max_message }}</span>
+            <span class="stat-label">Max chars</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value mono">Live</span>
+            <span class="stat-label">SQLite DB</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Message Form -->
+      <section class="composer-card card" aria-labelledby="composerHeading">
+        <div class="composer-header">
+          <h2 id="composerHeading">Sign the guestbook</h2>
+          <span class="shortcut-hint mono">Ctrl + Enter</span>
+        </div>
+
+        <form
+          id="guestbookForm"
+          action="{{ url_for('create_message_form') }}"
+          method="POST"
+          novalidate
+          data-min-name="{{ min_name }}"
+          data-max-name="{{ max_name }}"
+          data-min-message="{{ min_message }}"
+          data-max-message="{{ max_message }}"
+        >
+          <div class="field">
+            <div class="field-top">
+              <label for="nameInput">Your name</label>
+              <span class="char-counter mono" id="nameCounter">0 / {{ max_name }}</span>
+            </div>
+            <input
+              type="text"
+              id="nameInput"
+              name="name"
+              placeholder="e.g., Alex"
+              value="{{ form_name }}"
+              maxlength="{{ max_name }}"
+              autocomplete="name"
+              required
+              aria-describedby="nameError"
+              class="{% if errors.get('name') %}is-invalid{% endif %}"
+            >
+            <p class="field-error" id="nameError" role="alert">{{ errors.get('name', '') }}</p>
+          </div>
+
+          <div class="field">
+            <div class="field-top">
+              <label for="messageInput">Message</label>
+              <span class="char-counter mono" id="messageCounter">0 / {{ max_message }}</span>
+            </div>
+            <textarea
+              id="messageInput"
+              name="message"
+              rows="4"
+              placeholder="Write a friendly note, tip, or greeting..."
+              maxlength="{{ max_message }}"
+              required
+              aria-describedby="messageError"
+              class="{% if errors.get('message') %}is-invalid{% endif %}"
+            >{{ form_message }}</textarea>
+            <p class="field-error" id="messageError" role="alert">{{ errors.get('message', '') }}</p>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-label">Post Message</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <div class="security-note">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Validated input &middot; Escaped output &middot; Parameterized SQL</span>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Right Column: Message Feed -->
+    <section class="feed-column" aria-labelledby="feedHeading">
+      <div class="feed-toolbar">
+        <div class="feed-title-wrap">
+          <h2 id="feedHeading">Recent entries</h2>
+          <span class="count-pill mono" id="visibleCount">{{ messages | length }}</span>
+        </div>
+
+        <div class="feed-controls">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Filter messages..."
+              aria-label="Filter messages"
+            >
+          </div>
+
+          <button
+            type="button"
+            class="control-btn"
+            id="sortToggle"
+            data-sort="{{ sort_order }}"
+            aria-label="Toggle message order"
+            title="Toggle newest or oldest first"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 6h18M6 12h12M10 18h4"></path>
+            </svg>
+            <span id="sortLabel">{{ 'Oldest' if sort_order == 'asc' else 'Newest' }}</span>
+          </button>
+
+          <button
+            type="button"
+            class="control-btn icon-only"
+            id="refreshBtn"
+            aria-label="Refresh messages"
+            title="Refresh messages"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+              <path d="M3 21v-5h5"></path>
+              <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+              <path d="M21 3v5h-5"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Messages List (auto-escaped by Jinja2) -->
+      <div class="messages-list" id="messagesList" aria-live="polite">
+        {% for entry in messages %}
+          <article class="message-card card" data-id="{{ entry.id }}" data-timestamp="{{ entry.created_at }}">
+            <header class="message-head">
+              <div class="author-wrap">
+                <div class="avatar" aria-hidden="true">{{ entry.name[:1] | upper }}</div>
+                <div class="author-meta">
+                  <span class="author-name">{{ entry.name }}</span>
+                  <time class="message-time mono" datetime="{{ entry.created_at }}">{{ entry.created_at }}</time>
+                </div>
+              </div>
+              <span class="entry-id mono">#{{ entry.id }}</span>
+            </header>
+            <p class="message-body">{{ entry.message }}</p>
+          </article>
+        {% endfor %}
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state card" id="emptyState" {% if messages %}hidden{% endif %}>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <h3 id="emptyTitle">No messages yet</h3>
+        <p id="emptyDesc">Be the first visitor to sign the guestbook using the form.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Built with Flask, SQLite, HTML, CSS &amp; JavaScript.</span>
+      <span class="mono">gunicorn app:app ready</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

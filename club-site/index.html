@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ByteCraft Society (DEMO) — Fictional college tech club one-page website built from club-site-content.md.">
+  <meta name="theme-color" content="#0F6B5D">
+  <title>ByteCraft Society · DEMO — College Tech Club</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Section 0: Top Demo Strip -->
+  <div class="demo-strip" role="note">
+    <div class="container demo-strip-inner">
+      <span class="demo-pill">DEMO SITE</span>
+      <span>
+        <strong>ByteCraft Society</strong> is a fictional college tech club built to preview our
+        one-page layout. Dates, contacts, and projects below are sample placeholders.
+      </span>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 5l-4 14"></path>
+          </svg>
+        </span>
+        <span class="brand-name">ByteCraft Society</span>
+        <span class="brand-tag">DEMO</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#tracks" class="nav-link">Tracks</a>
+        <a href="#events" class="nav-link">Events</a>
+        <a href="#projects" class="nav-link">Showcase</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#join" class="btn btn-primary btn-sm nav-cta">Join the Club</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#tracks" class="mobile-nav-link">Tracks</a>
+        <a href="#events" class="mobile-nav-link">Events</a>
+        <a href="#projects" class="mobile-nav-link">Showcase</a>
+        <a href="#team" class="mobile-nav-link">Team</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+      </nav>
+      <a href="#join" class="btn btn-primary btn-full">Join the Demo Club</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Section 1: Hero Banner -->
+    <section class="hero" id="top">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow eyebrow-light">Fictional College Tech Club &middot; Demo</p>
+          <h1 class="hero-title">Build real things, together.</h1>
+          <p class="hero-lead">
+            ByteCraft Society is a student-run community where curious minds meet every week
+            to ship web apps, explore data, and tinker with hardware&mdash;no prior experience required.
+          </p>
+          <div class="hero-actions">
+            <a href="#join" class="btn btn-primary">
+              <span>Join the Club</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a href="#events" class="btn btn-ghost-light">See Demo Schedule</a>
+          </div>
+        </div>
+
+        <!-- Crisp Geometric Studio Visual (no broken stock photos) -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="studio-card">
+            <div class="studio-dots">
+              <span></span><span></span><span></span>
+              <span class="studio-label">weekly-lab.demo</span>
+            </div>
+            <div class="studio-lines">
+              <div class="code-line"><span class="tok-k">track</span> = <span class="tok-s">"Web · Data · Hardware"</span></div>
+              <div class="code-line"><span class="tok-k">schedule</span> = <span class="tok-s">"Thursdays · 5:30 PM"</span></div>
+              <div class="code-line"><span class="tok-k">experience</span> = <span class="tok-s">"Beginner-friendly"</span></div>
+              <div class="code-line"><span class="tok-k">membership</span> = <span class="tok-n">0</span> <span class="tok-c">// 100% free</span></div>
+            </div>
+            <div class="studio-chips">
+              <span class="mini-chip">15-min demo</span>
+              <span class="mini-chip">Open build time</span>
+              <span class="mini-chip">Peer mentors</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Quick Highlights -->
+    <section class="highlights" aria-label="Club highlights">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-item reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </div>
+            <h3>3 Core Tracks</h3>
+            <p>Web, Data/AI, and Open Hardware</p>
+          </div>
+
+          <div class="highlight-item reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <path d="M16 2v4M8 2v4M3 10h18"></path>
+              </svg>
+            </div>
+            <h3>Weekly Labs</h3>
+            <p>Thursdays &middot; 5:30 PM <em>(Demo)</em></p>
+          </div>
+
+          <div class="highlight-item reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>All Majors Welcome</h3>
+            <p>Zero prior coding needed</p>
+          </div>
+
+          <div class="highlight-item reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"></path>
+              </svg>
+            </div>
+            <h3>100% Free</h3>
+            <p>Student-led &amp; open source</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: About Us -->
+    <section class="section section-tint" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 class="section-title">Where curiosity turns into shipping.</h2>
+          <p>
+            Tired of watching tutorials alone? ByteCraft Society brings together designers,
+            programmers, makers, and first-time coders for two hours of hands-on building each week.
+          </p>
+          <p>
+            Instead of long lectures, every meeting runs like a mini studio: a 15-minute lightning
+            demo, followed by open team build time with peer mentors floating around to help debug,
+            brainstorm, and celebrate progress.
+          </p>
+          <p class="demo-caption">
+            <em>Demo note:</em> Replace this text with your real campus room number, founding year, and mission statement.
+          </p>
+        </div>
+
+        <figure class="about-media reveal">
+          <div class="media-card media-lab" aria-hidden="true">
+            <div class="media-grid-bg"></div>
+            <div class="session-flow">
+              <div class="flow-step">
+                <span class="flow-num">01</span>
+                <div>
+                  <strong>5:30 PM &middot; Lightning Demo</strong>
+                  <span>Short live walkthrough by a student lead</span>
+                </div>
+              </div>
+              <div class="flow-step">
+                <span class="flow-num">02</span>
+                <div>
+                  <strong>5:45 PM &middot; Studio Build Time</strong>
+                  <span>Form squads, build projects, pair up with mentors</span>
+                </div>
+              </div>
+              <div class="flow-step">
+                <span class="flow-num">03</span>
+                <div>
+                  <strong>7:15 PM &middot; Quick Show &amp; Tell</strong>
+                  <span>Share progress, wins, and blockers</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption>Demo schedule format &mdash; Thursday evening build session in the Innovation Lab.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 4: What We Build (Tracks) -->
+    <section class="section" id="tracks">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What We Build</p>
+          <h2 class="section-title">Pick a track&mdash;or mix all three.</h2>
+          <p class="section-subtitle">
+            Each track offers beginner-friendly starter challenges alongside open team builds.
+          </p>
+        </div>
+
+        <div class="card-grid card-grid-3">
+          <article class="track-card reveal">
+            <div class="track-icon track-icon--web" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Web &amp; Product Engineering</h3>
+            <p>
+              Design and deploy responsive websites, full-stack student tools, and APIs using HTML,
+              CSS, JavaScript, and Python. Ideal for beginners launching their first live project.
+            </p>
+            <div class="tag-row">
+              <span>HTML &amp; CSS</span>
+              <span>JavaScript</span>
+              <span>Flask</span>
+            </div>
+          </article>
+
+          <article class="track-card reveal">
+            <div class="track-icon track-icon--data" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+            </div>
+            <h3>Data, ML &amp; Automation</h3>
+            <p>
+              Clean messy datasets, create visual stories, and build practical scripts that save time.
+              Work through guided mini-challenges with peer code reviews.
+            </p>
+            <div class="tag-row">
+              <span>Python</span>
+              <span>Analytics</span>
+              <span>Scripts</span>
+            </div>
+          </article>
+
+          <article class="track-card reveal">
+            <div class="track-icon track-icon--hw" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+              </svg>
+            </div>
+            <h3>Hardware &amp; Creative Tech</h3>
+            <p>
+              Experiment with microcontrollers, sensors, LED displays, and rapid prototyping. Bring an
+              idea on a napkin and leave with a blinking proof of concept.
+            </p>
+            <div class="tag-row">
+              <span>Sensors</span>
+              <span>Arduino</span>
+              <span>Prototypes</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Upcoming Events (Demo) -->
+    <section class="section section-tint" id="events">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Upcoming Events &middot; Demo</p>
+          <h2 class="section-title">Sample Semester Schedule</h2>
+          <p class="section-subtitle">
+            All dates, times, and room numbers below are fictional demo entries.
+          </p>
+        </div>
+
+        <div class="agenda-list">
+          <article class="agenda-row reveal">
+            <div class="agenda-meta">
+              <span class="agenda-date">Thu, Week 2 &middot; 5:30 PM</span>
+              <span class="agenda-loc">Engineering Hall, Room 204</span>
+            </div>
+            <div class="agenda-info">
+              <h3>Kickoff &amp; Lightning Talks</h3>
+              <p>Meet the club leads, pitch project ideas, and form casual build squads. Pizza placeholder included.</p>
+            </div>
+            <span class="agenda-badge">Social</span>
+          </article>
+
+          <article class="agenda-row reveal">
+            <div class="agenda-meta">
+              <span class="agenda-date">Thu, Week 4 &middot; 5:30 PM</span>
+              <span class="agenda-loc">Makerspace Lab B</span>
+            </div>
+            <div class="agenda-info">
+              <h3>Ship Your First Webpage</h3>
+              <p>Beginner-friendly HTML/CSS workshop. Leave with a live page deployed on the web.</p>
+            </div>
+            <span class="agenda-badge">Workshop</span>
+          </article>
+
+          <article class="agenda-row reveal">
+            <div class="agenda-meta">
+              <span class="agenda-date">Sat, Week 7 &middot; 10:00 AM</span>
+              <span class="agenda-loc">Student Union Atrium</span>
+            </div>
+            <div class="agenda-info">
+              <h3>24-Hour Mini-Hackathon (Demo)</h3>
+              <p>Team up in groups of 2&ndash;4 to prototype a useful campus app or creative gadget.</p>
+            </div>
+            <span class="agenda-badge agenda-badge--accent">Hackathon</span>
+          </article>
+
+          <article class="agenda-row reveal">
+            <div class="agenda-meta">
+              <span class="agenda-date">Thu, Week 10 &middot; 5:30 PM</span>
+              <span class="agenda-loc">Auditorium 110</span>
+            </div>
+            <div class="agenda-info">
+              <h3>Demo Day Showcase</h3>
+              <p>Five-minute lightning demos of what teams built this semester, open to friends and faculty.</p>
+            </div>
+            <span class="agenda-badge">Showcase</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Demo Projects Showcase -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Sample Showcase</p>
+          <h2 class="section-title">Demo Projects</h2>
+          <p class="section-subtitle">
+            Illustrative fictional cards showing how finished club builds can be featured.
+          </p>
+        </div>
+
+        <div class="card-grid card-grid-3">
+          <article class="project-card reveal">
+            <div class="project-art project-art--one" aria-hidden="true">
+              <span class="art-tag">DEMO BUILD 01</span>
+              <svg viewBox="0 0 120 64" width="120" height="64" fill="none">
+                <rect x="8" y="8" width="104" height="48" rx="8" stroke="currentColor" stroke-opacity="0.35" stroke-width="2"/>
+                <circle cx="38" cy="30" r="9" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                <circle cx="72" cy="24" r="6" fill="currentColor" fill-opacity="0.35"/>
+                <circle cx="88" cy="40" r="7" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                <path d="M47 28h19M76 29l7 7" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3"/>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>StudySpot Live <span class="demo-inline">Fictional</span></h3>
+              <p>A lightweight map showing open study tables and outlet availability across campus libraries, updated by students in real time.</p>
+              <div class="tag-row">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>JSON</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art project-art--two" aria-hidden="true">
+              <span class="art-tag">DEMO BUILD 02</span>
+              <svg viewBox="0 0 120 64" width="120" height="64" fill="none">
+                <rect x="16" y="10" width="38" height="44" rx="5" stroke="currentColor" stroke-opacity="0.4" stroke-width="2"/>
+                <path d="M24 22h22M24 31h18M24 40h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M60 32h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="78" y="14" width="28" height="36" rx="5" fill="currentColor" fill-opacity="0.16" stroke="currentColor" stroke-width="2"/>
+                <path d="M84 26h16M84 35h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>Syllabus Parser <span class="demo-inline">Fictional</span></h3>
+              <p>Upload a course PDF and export assignment deadlines straight into a clean calendar file so nothing sneaks up during midterms.</p>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>SQLite</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art project-art--three" aria-hidden="true">
+              <span class="art-tag">DEMO BUILD 03</span>
+              <svg viewBox="0 0 120 64" width="120" height="64" fill="none">
+                <rect x="22" y="14" width="76" height="36" rx="10" stroke="currentColor" stroke-opacity="0.4" stroke-width="2"/>
+                <path d="M34 38c6-12 12-12 18 0s12 8 18-4 10-10 16-2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="86" cy="32" r="4" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>Desk Climate Node <span class="demo-inline">Fictional</span></h3>
+              <p>A pocket-sized sensor display that tracks temperature, humidity, and air quality in the club makerspace with a simple dashboard.</p>
+              <div class="tag-row">
+                <span>Microcontroller</span>
+                <span>Sensors</span>
+                <span>Dashboard</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Club Leads (Fictional Demo Team) -->
+    <section class="section section-tint" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Demo Team</p>
+          <h2 class="section-title">Meet the Club Leads</h2>
+          <p class="section-subtitle">
+            Fictional sample profiles &mdash; replace with your real officers and headshots.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-avatar avatar-1" aria-hidden="true">ML</div>
+            <h3>Maya Lin <span class="demo-inline">Demo</span></h3>
+            <p class="team-role">President &middot; CS</p>
+            <p class="team-bio">Hosts kickoff nights &amp; coordinates semester partnerships.</p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar avatar-2" aria-hidden="true">DB</div>
+            <h3>Devon Brooks <span class="demo-inline">Demo</span></h3>
+            <p class="team-role">VP of Workshops &middot; ECE</p>
+            <p class="team-bio">Plans hands-on labs and maintains the hardware locker.</p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar avatar-3" aria-hidden="true">PN</div>
+            <h3>Priya Nair <span class="demo-inline">Demo</span></h3>
+            <p class="team-role">Web Lead &middot; IT</p>
+            <p class="team-bio">Helps new members ship their first web apps and portfolios.</p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar avatar-4" aria-hidden="true">SP</div>
+            <h3>Samir Patel <span class="demo-inline">Demo</span></h3>
+            <p class="team-role">Community Lead &middot; Design</p>
+            <p class="team-bio">Runs Demo Day, club branding, and beginner onboarding.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Collapsible FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>Do I need coding experience to join?</summary>
+            <p>Not at all. About half of this demo club concept is aimed at complete beginners. Bring a laptop if you have one&mdash;peer mentors pair up with anyone starting from scratch.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How much time does it take each week?</summary>
+            <p>Drop in whenever your schedule allows. Weekly build sessions are flexible, and you can jump into a project mid-semester without falling behind.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Is there a membership fee?</summary>
+            <p>No. This demo club is designed to be completely free and open to students from every major.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Can I pitch my own project idea?</summary>
+            <p>Yes! Open project pitches happen at kickoff and during the first ten minutes of each lab session.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Is this a real college club?</summary>
+            <p>No&mdash;this page is a <strong>demo website</strong> built from the fictional ByteCraft Society content plan in <code>club-site-content.md</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Dark Join CTA -->
+    <section class="section-cta" id="join">
+      <div class="container cta-inner reveal">
+        <p class="eyebrow eyebrow-light">Join ByteCraft Society &middot; Demo</p>
+        <h2 class="cta-title">Ready to build your next project?</h2>
+        <p class="cta-subtitle">
+          Try the interactive demo signup form below, or swap the link for a real Google Form before launching.
+        </p>
+        <div class="cta-actions">
+          <button type="button" class="btn btn-primary" id="openSignupBtn">Open Demo Signup Form</button>
+          <a href="mailto:hello@bytecraft-demo.example" class="btn btn-ghost-light">Email Club Leads</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 10: Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <strong>ByteCraft Society</strong>
+          <span class="demo-pill">DEMO</span>
+        </div>
+        <p class="footer-note">Fictional college tech club website built as a standalone responsive preview.</p>
+      </div>
+
+      <div>
+        <h4>Demo Contact</h4>
+        <p>hello@bytecraft-demo.example</p>
+        <p>Room 204, Engineering Hall (Placeholder)</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#tracks">Tracks</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#projects">Showcase</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>Demo content only &mdash; replace all names, dates, emails, and links before publishing publicly.</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Demo Signup Modal -->
+  <dialog class="signup-dialog" id="signupDialog" aria-labelledby="signupTitle">
+    <form class="dialog-card" id="signupForm" method="dialog">
+      <div class="dialog-head">
+        <div>
+          <span class="demo-pill">DEMO FORM</span>
+          <h3 id="signupTitle">Join ByteCraft Society</h3>
+        </div>
+        <button type="button" class="dialog-close" id="closeSignupBtn" aria-label="Close form">&times;</button>
+      </div>
+      <p class="dialog-desc">Nothing is sent or stored&mdash;this interactive preview simulates your club signup form.</p>
+
+      <label class="form-field">
+        <span>Your name</span>
+        <input type="text" id="demoName" placeholder="e.g., Jordan" maxlength="60" required>
+      </label>
+
+      <label class="form-field">
+        <span>Campus email (demo)</span>
+        <input type="email" id="demoEmail" placeholder="you@college-demo.example" maxlength="100" required>
+      </label>
+
+      <label class="form-field">
+        <span>Preferred track</span>
+        <select id="demoTrack">
+          <option value="Web & Product Engineering">Web &amp; Product Engineering</option>
+          <option value="Data, ML & Automation">Data, ML &amp; Automation</option>
+          <option value="Hardware & Creative Tech">Hardware &amp; Creative Tech</option>
+          <option value="Not sure yet — exploring">Not sure yet &mdash; exploring</option>
+        </select>
+      </label>
+
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" id="cancelSignupBtn">Cancel</button>
+        <button type="submit" class="btn btn-primary">Preview Signup</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
